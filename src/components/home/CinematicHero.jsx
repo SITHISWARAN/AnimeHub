@@ -891,7 +891,7 @@ export function CinematicHero() {
       <motion.div
         aria-hidden="true"
         style={{ x: charMouseX, y: charMouseY }}
-        className="pointer-events-none absolute inset-x-0 bottom-0 z-[20] will-change-transform"
+        className="pointer-events-none absolute inset-x-0 bottom-[17rem] sm:bottom-0 z-[20] will-change-transform"
       >
         <motion.div style={{ y: charScrollY }} className="relative h-full w-full will-change-transform">
           <div className="grid">
