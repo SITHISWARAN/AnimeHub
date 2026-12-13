@@ -917,7 +917,7 @@ export function CinematicHero() {
                     style={{ filter: activeScene.charFilter }}
                     animate={reducedMotion ? undefined : { y: [0, -6, 0] }}
                     transition={{ duration: 5.4, repeat: Infinity, ease: 'easeInOut' }}
-                    className={`${activeScene.charSizeClass} ah-hero-character ${activeScene.charWideMobile ? 'ah-hero-character-wide' : ''} w-auto object-contain object-bottom will-change-transform`}
+                   className={`${activeScene.charSizeClass} ah-hero-character ${activeScene.charWideMobile ? 'ah-hero-character-wide' : ''} w-auto object-contain object-bottom will-change-transform`}
                 </div>
               </motion.div>
             </AnimatePresence>
