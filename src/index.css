@@ -307,6 +307,11 @@
     max-width: 94vw;
     max-height: 58vh;
   }
+    .ah-hero-character-wide {
+    width: 150vw;
+    max-width: none;
+    height: auto;
+  }
 }
 
 .ah-ambient-light {
