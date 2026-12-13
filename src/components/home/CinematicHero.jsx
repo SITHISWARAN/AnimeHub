@@ -48,6 +48,7 @@ const HERO_SCENES = [
     bgFilter: 'contrast(1.08) saturate(1.22) brightness(1.06)',
     charUrl: '/images/hero/char-01-dbz.webp',
     charAlt: 'Golden-haired and electric-blue-haired shonen martial arts warrior duo tribute art',
+    charWideMobile: true,
     charPositionClass: 'justify-center lg:justify-end lg:pr-[3vw]',
     charSizeClass: 'h-[52vh] sm:h-[64vh] lg:h-[78vh] xl:h-[84vh]',
     charFilter:
@@ -208,6 +209,7 @@ const HERO_SCENES = [
     bgFilter: 'contrast(1.06) saturate(1.22) brightness(1.06)',
     charUrl: '/images/hero/char-06-naruto.webp',
     charAlt: 'Orange-clad blond ninja and white-and-violet rival shinobi duo tribute art',
+    charWideMobile: true,
     charPositionClass: 'justify-center lg:justify-end lg:pr-[3vw]',
     charSizeClass: 'h-[52vh] sm:h-[64vh] lg:h-[78vh] xl:h-[84vh]',
     charFilter:
@@ -891,7 +893,7 @@ export function CinematicHero() {
       <motion.div
         aria-hidden="true"
         style={{ x: charMouseX, y: charMouseY }}
-        className="pointer-events-none absolute inset-x-0 bottom-[17rem] sm:bottom-0 z-[20] will-change-transform"
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-[20] will-change-transform"
       >
         <motion.div style={{ y: charScrollY }} className="relative h-full w-full will-change-transform">
           <div className="grid">
