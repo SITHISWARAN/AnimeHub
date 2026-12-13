@@ -305,13 +305,13 @@
     width: auto;
     height: auto;
     max-width: 94vw;
-    max-height: 62vh;
-    max-height: 62svh;
+    max-height: 50vh;
+    max-height: 50svh;
   }
 
   .ah-hero-character.ah-hero-character-wide {
     width: auto !important;
-    height: 62svh !important;
+    height: 50svh !important;
     max-width: none !important;
     max-height: none !important;
   }
