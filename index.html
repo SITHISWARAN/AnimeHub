@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>AnimeHub — Anime Discovery &amp; Curated Store</title>
+    <meta
+      name="description"
+      content="An anime discovery and curated demonstration merchandise platform built with React, Vite, Express, MongoDB, and AniList GraphQL API."
+    />
+    <meta name="author" content="Sithiswaran" />
+    <meta name="creator" content="Sithiswaran" />
+    <meta property="og:title" content="AnimeHub — Anime Discovery &amp; Curated Store" />
+    <meta
+      property="og:description"
+      content="An anime discovery and curated demonstration merchandise platform built with React, Vite, Express, MongoDB, and AniList GraphQL API."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" as="image" href="/images/hero/world-01-dbz.webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="/images/hero/char-01-dbz.webp" fetchpriority="high" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('animehub-theme');
+          var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+          document.documentElement.classList.toggle('dark', theme === 'dark');
+          document.documentElement.dataset.theme = theme;
+        } catch (_err) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

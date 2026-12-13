@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build & deployment outputs
+dist/
+build/
+coverage/
+.vercel/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# AI Studio temporary files
+.aistudio/
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor temporary files
+*.tmp
+*.swp
