@@ -1,8 +1,4 @@
-<h1 align="center">AnimeHub</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=F4511E&center=true&vCenter=true&width=560&lines=Discover+anime.+Review+it.+Shop+it.;Full-stack+MERN%2C+built+end+to+end." alt="Discover anime. Review it. Shop it. Full-stack MERN, built end to end." />
-</p>
+<h1 align="center"><a href="https://animehub-world.vercel.app/"><img width="100%" src="docs/animehub.svg" alt="AnimeHub — Discover anime. Review it. Shop it. Full-stack MERN, built end to end."></a></h1>
 
 <p align="center">
   <a href="#implemented-features"><b>Features</b></a> &nbsp; / &nbsp;
@@ -11,7 +7,7 @@
   <a href="#known-limitations--current-verification-status"><b>Limitations</b></a>
 </p>
 
-<img src="https://github.com/user-attachments/assets/9454b867-ec33-4b8e-9a94-c079ef2f8cb2" alt="AnimeHub storefront banner" width="100%">
+<a href="https://animehub-world.vercel.app/"><img src="https://github.com/user-attachments/assets/9454b867-ec33-4b8e-9a94-c079ef2f8cb2" alt="AnimeHub storefront banner" width="100%"></a>
 
 <!-- Replace the six PNG files in docs/screenshots with your own screenshots. Keep the filenames. -->
 <details>
