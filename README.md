@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=F4511E&center=true&vCenter=true&width=560&lines=Discover+anime.+Review+it.+Shop+it.;Full-stack+MERN%2C+built+end+to+end." alt="Discover anime. Review it. Shop it. Full-stack MERN, built end to end." />
 </p>
 <h2 align="center">
-  <a href="https://animehub-world.vercel.app/">▶Live Demo Click Me◀</a>
+  <a href="https://animehub-world.vercel.app/">▶View Live Demo◀</a>
 </h2>
 <p align="center">
   <a href="#implemented-features"><b>Features</b></a> &nbsp; / &nbsp;
@@ -13,7 +13,7 @@
   <a href="#known-limitations--current-verification-status"><b>Limitations</b></a>
 </p>
 
-<img width="1400" height="660" alt="Clip_20261229_220500_0" src="https://github.com/user-attachments/assets/3dfde7cd-1726-4059-825b-d5d19ddfa9f7" alt="AnimeHub storefront banner" width="100%" />
+<img width="1400" height="660" src="https://github.com/user-attachments/assets/3dfde7cd-1726-4059-825b-d5d19ddfa9f7" alt="AnimeHub storefront banner" width="100%" />
 
 <!-- Screenshots are stored in the top-level Screenshots folder beside this README. -->
 <details open>
