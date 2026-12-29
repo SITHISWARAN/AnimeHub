@@ -836,7 +836,7 @@ export function CinematicHero() {
                   </motion.div>
 
                   {/* Oversized Responsive Title with Preserved Shimmer & Staggered Blur-to-Sharp Reveal */}
-                  <h1 className="font-display text-[clamp(2.65rem,7.8vw,7.75rem)] font-extrabold leading-[0.9] tracking-[-0.028em] uppercase drop-shadow-[0_8px_28px_rgba(0,0,0,0.82)]">
+                  <h1 className="font-display text-[clamp(2.65rem,6.2vw,6.25rem)] font-extrabold leading-[0.9] tracking-[-0.028em] uppercase drop-shadow-[0_8px_28px_rgba(0,0,0,0.82)]">
                     <span className="block">
                       <MaskedLetterLine
                         text={activeScene.headlineLine1}
