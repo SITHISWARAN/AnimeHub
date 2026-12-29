@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=F4511E&center=true&vCenter=true&width=560&lines=Discover+anime.+Review+it.+Shop+it.;Full-stack+MERN%2C+built+end+to+end." alt="Discover anime. Review it. Shop it. Full-stack MERN, built end to end." />
 </p>
 <h2 align="center">
-  <a href="https://animehub-world.vercel.app/">Live Demo →</a>
+  <a href="https://animehub-world.vercel.app/">->Live Demo Click Me<-</a>
 </h2>
 <p align="center">
   <a href="#implemented-features"><b>Features</b></a> &nbsp; / &nbsp;
