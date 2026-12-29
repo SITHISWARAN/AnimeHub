@@ -1,4 +1,8 @@
-<h1 align="center"><a href="https://animehub-world.vercel.app/"><img width="100%" src="docs/animehub.svg" alt="AnimeHub — Discover anime. Review it. Shop it. Full-stack MERN, built end to end."></a></h1>
+<h1 align="center">AnimeHub</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=F4511E&center=true&vCenter=true&width=560&lines=Discover+anime.+Review+it.+Shop+it.;Full-stack+MERN%2C+built+end+to+end." alt="Discover anime. Review it. Shop it. Full-stack MERN, built end to end." />
+</p>
 
 <p align="center">
   <a href="#implemented-features"><b>Features</b></a> &nbsp; / &nbsp;
@@ -7,22 +11,28 @@
   <a href="#known-limitations--current-verification-status"><b>Limitations</b></a>
 </p>
 
-<a href="https://animehub-world.vercel.app/"><img src="https://github.com/user-attachments/assets/9454b867-ec33-4b8e-9a94-c079ef2f8cb2" alt="AnimeHub storefront banner" width="100%"></a>
+<img src="https://github.com/user-attachments/assets/9454b867-ec33-4b8e-9a94-c079ef2f8cb2" alt="AnimeHub storefront banner" width="100%">
 
-<!-- Replace the six PNG files in docs/screenshots with your own screenshots. Keep the filenames. -->
-<details>
-<summary><strong>Screenshot gallery</strong> &nbsp; · &nbsp; Discovery → Reviews → Store → Cart → Checkout → Admin</summary>
+<!-- Screenshots are stored in the top-level Screenshots folder beside this README. -->
+<details open>
+<summary><strong>Screenshot gallery</strong> &nbsp; · &nbsp; Home → Discovery → Anime → Store</summary>
 
 <table>
   <tr>
-    <td width="33%"><a href="docs/screenshots/discovery.png"><img width="100%" src="docs/screenshots/discovery.png" alt="Discovery screenshot"></a></td>
-    <td width="33%"><a href="docs/screenshots/reviews.png"><img width="100%" src="docs/screenshots/reviews.png" alt="Reviews screenshot"></a></td>
-    <td width="33%"><a href="docs/screenshots/store.png"><img width="100%" src="docs/screenshots/store.png" alt="Store screenshot"></a></td>
+    <td width="50%"><a href="Screenshots/Landing%20page.png"><img width="100%" src="Screenshots/Landing%20page.png" alt="AnimeHub landing page"></a></td>
+    <td width="50%"><a href="Screenshots/Landing%20page%202.png"><img width="100%" src="Screenshots/Landing%20page%202.png" alt="AnimeHub featured anime carousel"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="docs/screenshots/cart.png"><img width="100%" src="docs/screenshots/cart.png" alt="Cart screenshot"></a></td>
-    <td width="33%"><a href="docs/screenshots/checkout.png"><img width="100%" src="docs/screenshots/checkout.png" alt="Checkout screenshot"></a></td>
-    <td width="33%"><a href="docs/screenshots/admin.png"><img width="100%" src="docs/screenshots/admin.png" alt="Admin screenshot"></a></td>
+    <td width="50%"><a href="Screenshots/Landing%20page%203.png"><img width="100%" src="Screenshots/Landing%20page%203.png" alt="Dragon Ball Z landing showcase"></a></td>
+    <td width="50%"><a href="Screenshots/Discovery.png"><img width="100%" src="Screenshots/Discovery.png" alt="Anime discovery page"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="Screenshots/animes.png"><img width="100%" src="Screenshots/animes.png" alt="Anime catalogue"></a></td>
+    <td width="50%"><a href="Screenshots/popular.png"><img width="100%" src="Screenshots/popular.png" alt="Popular anime showcase"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="Screenshots/Store.png"><img width="100%" src="Screenshots/Store.png" alt="AnimeHub storefront"></a></td>
+    <td width="50%"><a href="Screenshots/Animations.png"><img width="100%" src="Screenshots/Animations.png" alt="AnimeHub animations showcase"></a></td>
   </tr>
 </table>
 
