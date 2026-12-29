@@ -3,11 +3,9 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=F4511E&center=true&vCenter=true&width=560&lines=Discover+anime.+Review+it.+Shop+it.;Full-stack+MERN%2C+built+end+to+end." alt="Discover anime. Review it. Shop it. Full-stack MERN, built end to end." />
 </p>
-<p align="center">
-  <a href="https://animehub-world.vercel.app/">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-Open_AnimeHub-F4511E?style=for-the-badge&logo=vercel&logoColor=white" height="48" alt="Live demo: open AnimeHub">
-  </a>
-</p>
+<h2 align="center">
+  <a href="https://animehub-world.vercel.app/">Live Demo →</a>
+</h2>
 <p align="center">
   <a href="#implemented-features"><b>Features</b></a> &nbsp; / &nbsp;
   <a href="#architecture--directory-structure"><b>Architecture</b></a> &nbsp; / &nbsp;
