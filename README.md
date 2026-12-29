@@ -19,20 +19,12 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="Screenshots/Landing%20page.png"><img width="100%" src="Screenshots/Landing%20page.png" alt="AnimeHub landing page"></a></td>
     <td width="50%"><a href="Screenshots/Landing%20page%202.png"><img width="100%" src="Screenshots/Landing%20page%202.png" alt="AnimeHub featured anime carousel"></a></td>
-  </tr>
-  <tr>
     <td width="50%"><a href="Screenshots/Landing%20page%203.png"><img width="100%" src="Screenshots/Landing%20page%203.png" alt="Dragon Ball Z landing showcase"></a></td>
+  </tr>
+  <tr>
     <td width="50%"><a href="Screenshots/Discovery.png"><img width="100%" src="Screenshots/Discovery.png" alt="Anime discovery page"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="Screenshots/animes.png"><img width="100%" src="Screenshots/animes.png" alt="Anime catalogue"></a></td>
-    <td width="50%"><a href="Screenshots/popular.png"><img width="100%" src="Screenshots/popular.png" alt="Popular anime showcase"></a></td>
-  </tr>
-  <tr>
     <td width="50%"><a href="Screenshots/Store.png"><img width="100%" src="Screenshots/Store.png" alt="AnimeHub storefront"></a></td>
-    <td width="50%"><a href="Screenshots/Animations.png"><img width="100%" src="Screenshots/Animations.png" alt="AnimeHub animations showcase"></a></td>
   </tr>
 </table>
 
