@@ -11,7 +11,7 @@
   <a href="#known-limitations--current-verification-status"><b>Limitations</b></a>
 </p>
 
-<img src="https://github.com/user-attachments/assets/9454b867-ec33-4b8e-9a94-c079ef2f8cb2" alt="AnimeHub storefront banner" width="100%">
+<img width="1400" height="660" alt="Clip_20261229_220500_0" src="https://github.com/user-attachments/assets/3dfde7cd-1726-4059-825b-d5d19ddfa9f7" alt="AnimeHub storefront banner" width="100%" />
 
 <!-- Screenshots are stored in the top-level Screenshots folder beside this README. -->
 <details open>
@@ -19,12 +19,12 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="Screenshots/Landing%20page%202.png"><img width="100%" src="Screenshots/Landing%20page%202.png" alt="AnimeHub featured anime carousel"></a></td>
-    <td width="50%"><a href="Screenshots/Landing%20page%203.png"><img width="100%" src="Screenshots/Landing%20page%203.png" alt="Dragon Ball Z landing showcase"></a></td>
+    <td width="50%"><a href="Screenshots/Landing%20page%202.webp"><img width="100%" src="Screenshots/Landing%20page%202.webp" alt="AnimeHub featured anime carousel"></a></td>
+    <td width="50%"><a href="Screenshots/Landing%20page%203.webp"><img width="100%" src="Screenshots/Landing%20page%203.webp" alt="Dragon Ball Z landing showcase"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="Screenshots/Discovery.png"><img width="100%" src="Screenshots/Discovery.png" alt="Anime discovery page"></a></td>
-    <td width="50%"><a href="Screenshots/Store.png"><img width="100%" src="Screenshots/Store.png" alt="AnimeHub storefront"></a></td>
+    <td width="50%"><a href="Screenshots/Discovery.webp"><img width="100%" src="Screenshots/Discovery.webp" alt="Anime discovery page"></a></td>
+    <td width="50%"><a href="Screenshots/Store.webp"><img width="100%" src="Screenshots/Store.webp" alt="AnimeHub storefront"></a></td>
   </tr>
 </table>
 
