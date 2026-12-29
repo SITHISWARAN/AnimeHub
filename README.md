@@ -1,7 +1,5 @@
-<img width="1351" height="640" alt="Clip_20261229_192325_0" src="https://github.com/user-attachments/assets/e70227b2-4524-45d1-bfd7-35d0d1a19bbf" /><img width="1351" height="640" alt="Clip_20261229_192325_0" src="https://github.com/user-attachments/assets/ac3a6231-5ea1-4859-8515-19658c7944b9" /><div align="center">
 
-<img src="<img width="1351" height="640" alt="Clip_20261229_192325_0" src="https://github.com/user-attachments/assets/9454b867-ec33-4b8e-9a94-c079ef2f8cb2" />
-" alt="AnimeHub storefront banner" width="100%">
+<img src="<img width="1351" height="640" alt="Clip_20261229_192325_0" src="https://github.com/user-attachments/assets/9454b867-ec33-4b8e-9a94-c079ef2f8cb2" />" alt="AnimeHub storefront banner" width="100%">
 
 # AnimeHub
 
